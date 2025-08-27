@@ -1,0 +1,35 @@
+body{
+  background-color: rgb(242, 236, 227);
+}
+h1{
+  font-size: 5em;
+  text-align: center;
+  color:  rgb(161, 7, 15);
+  margin-bottom: 0;
+}
+h2{
+  text-align: right;
+  padding-right: 400px;
+}
+#showJoke{
+  padding: 15px;
+  border-radius: 5px;
+  background-color: rgb(161, 7, 15);
+  color: white;
+  border: none;
+  display: block;
+  margin: 200px auto;
+  transition: 0s ease;
+}
+#showJoke:hover{
+  color: rgb(161, 7, 15) ;
+  background-color: white;
+  border: 2px solid rgb(161, 7, 15);
+  cursor: pointer;
+}
+#joke{
+  font-size: 2em;
+  font-style: italic;
+  margin: 100px auto;;
+  text-align: center;
+}
